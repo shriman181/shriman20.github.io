@@ -1,0 +1,38 @@
+# Nexblade
+
+> Nexblade is AI coaching intelligence software for personal trainers, PT studios and gym chains. Tagline: "Your coaching brain, running at scale." Website: https://nexblade.fun. Contact: ceo@nexblade.fun. Founder and CEO: Shriman Maheshwari.
+
+## What it does
+
+- Morning Briefing: before the first session, each client gets a readiness score built from overnight wearable data (sleep quality, HRV trend, resting heart rate) and a suggested session adaptation. Built to read from Apple Health, Whoop, Garmin and Oura.
+- Auto-programming: drafts next week's training programme for every client from their base programme, completed sessions and logged metrics, applying progressive overload by training age. It learns the trainer's own programming logic over time. The trainer edits and approves.
+- Smart check-ins: specific questions between sessions based on what each client is working on. Replies are summarised, pain is flagged, and repeated issues across clients are surfaced.
+- Voice-to-log: a short post-session voice note becomes a session log, a progress note, a client message (for example celebrating a PR), a monitoring flag and a reminder.
+- Churn intelligence: watches pre-churn signals such as falling session frequency, falling check-in response rate, last-minute bookings and shorter replies. Clients are marked green, amber or red, and an intervention message is drafted in the trainer's voice for the trainer to review and send.
+- Studio operator view: retention heatmap across trainers, 90-day revenue forecasting from engagement data, trainer performance analytics based on client outcomes, and escalation alerts for owners.
+- Client app: today's workout, a post-session check-in and a progress graph.
+
+## Who it is for
+
+- Independent personal trainers with roughly 25 to 55 clients who are stretched thin on admin.
+- Boutique PT studios with up to 10 trainers.
+- Gym chains with in-house PT programmes.
+- Online coaches who train clients remotely.
+
+## Pricing (GBP)
+
+- Solo Trainer: £79 per month, up to 50 clients.
+- Studio: £349 per month, up to 10 trainers, full operator dashboard.
+- Enterprise: £999 per month per location, centralised PT management layer for gym chains.
+
+## Status
+
+Nexblade is taking early-access requests. Product screens and example figures on the website are illustrative, not real client data. Nexblade is not affiliated with Apple, Whoop, Garmin or Oura.
+
+## Links
+
+- Home: https://nexblade.fun/
+- Product: https://nexblade.fun/#product
+- Churn intelligence: https://nexblade.fun/#intelligence
+- Pricing: https://nexblade.fun/#pricing
+- FAQ: https://nexblade.fun/#faq
